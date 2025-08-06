@@ -1,6 +1,4 @@
-import Lib.*;
-import Lib.Discount.*;
-
+import lip.*;
 public class App{
 
     private static int passedCount = 0;
@@ -93,8 +91,8 @@ public class App{
         check("Promotion update works", pricingService.calculateItemPrice(threeApples) == 15.0); // 30 * 0.5 = 15.0
 
         System.out.println("\n--- Testing ProductCatalog ---");
-        check("Find existing product", catalog.findById("P001").equals(apple));
-        check("Find non-existent product returns null", catalog.findById("P999") == null);
+        check("Find existing product", catalog.findByID("P001").equals(apple));
+        check("Find non-existent product returns null", catalog.findByID("P999") == null);
 
         // --- สรุปผล ---
         System.out.println("\n--------------------");
